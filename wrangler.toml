@@ -1,0 +1,12 @@
+name = "estudos"
+main = "worker.js"
+compatibility_date = "2024-12-18"
+
+[build]
+command = "exit 0"
+
+[build.upload]
+format = "modules"
+
+[env.production]
+vars = { }
